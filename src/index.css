@@ -121,6 +121,25 @@ button:hover {
   box-shadow: 0 6px 12px rgba(16, 185, 129, 0.4);
 }
 
+/* Theme toggle button in header */
+.header button {
+  width: 100%;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  padding: 0.8rem 1rem;
+  font-size: 0.9rem;
+  text-align: left;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.header button:hover {
+  background: rgba(255, 255, 255, 0.3);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: none;
+  box-shadow: none;
+}
+
 /* Forms */
 form {
   max-width: 600px;
@@ -172,23 +191,51 @@ body.light {
   color: #333;
 }
 
+body.light main {
+  background: linear-gradient(135deg, #f0fdf4, #ecfdf5);
+}
+
 body.dark {
-  background: #121212;
-  color: white;
+  background: #1a1a1a;
+  color: #e0e0e0;
 }
 
-body.dark nav {
-  background: #111;
-}
-
-body.dark .footer {
-  background: #000;
+body.dark main {
+  background: #1a1a1a;
+  margin-left: 280px;
 }
 
 body.dark .header {
-  background: linear-gradient(135deg, #000, #444);
+  background: linear-gradient(135deg, #0d3b2d, #047857);
+}
+
+body.dark nav a {
+  color: #e0e0e0;
 }
 
 body.dark nav a:hover {
-  color: #ff4d4d;
+  background: rgba(255, 255, 255, 0.15);
+  border-left-color: #fbbf24;
+}
+
+body.dark .footer {
+  background: #0d3b2d;
+}
+
+body.dark .features,
+body.dark form {
+  background: #2a2a2a;
+  border: 1px solid #444;
+}
+
+body.dark form input,
+body.dark form textarea {
+  background: #333;
+  border-color: #555;
+  color: #e0e0e0;
+}
+
+body.dark form input:focus,
+body.dark form textarea:focus {
+  border-color: #10b981;
 }
